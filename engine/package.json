@@ -1,0 +1,11 @@
+{
+  "name": "vakil-typist-engine",
+  "version": "1.5.0",
+  "private": true,
+  "description": "Builds the single-file engine (vt.cjs) bundled in the Vakil Typist plugin skill.",
+  "scripts": {
+    "build": "esbuild src/cli.js --bundle --platform=node --target=node18 --format=cjs --legal-comments=none --outfile=../plugins/vakil-typist/skills/vakil-typist/scripts/vt.cjs"
+  },
+  "devDependencies": { "esbuild": "^0.24.0" },
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "vakil-typist",
+  "displayName": "Vakil Typist",
+  "version": "1.5.0",
+  "description": "Court-ready typing for Indian advocates in Marathi, Hindi and English: photos of handwritten drafts, marked-up printouts and voice dictation become court-format PDF and Word files (margins, stamp-paper space, Devanagari numerals, page numbers), revised in the same chat. Works in the Claude mobile app.",
+  "author": { "name": "Vakil Typist" },
+  "license": "MIT",
+  "keywords": ["legal", "advocate", "lawyer", "court", "marathi", "hindi", "devanagari", "india", "typing", "drafting", "pdf", "docx"]
+}

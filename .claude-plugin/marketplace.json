@@ -1,0 +1,13 @@
+{
+  "name": "vakil-typist",
+  "description": "Vakil Typist — court-ready drafting and typing for Indian advocates (Marathi, Hindi, English).",
+  "owner": { "name": "Vakil Typist" },
+  "plugins": [
+    {
+      "name": "vakil-typist",
+      "source": "./plugins/vakil-typist",
+      "description": "Photos of handwritten drafts, marked-up printouts and dictation → court-format PDF and Word files in Marathi, Hindi or English, revised in the same chat.",
+      "version": "1.5.0"
+    }
+  ]
+}
